@@ -203,3 +203,9 @@ Advanced feature selection, experiment comparison, pipeline monitoring, and mode
 | Latest Signal | Model Comparison | Pipeline Operations Center |
 |---|---|---|
 | ![Latest Signal](assets/screenshots/latest-signal.png) | ![Model Comparison](assets/screenshots/model-comparison.png) | ![Pipeline Operations Center](assets/screenshots/pipeline_operations-center.png) |
+
+## System Architecture Diagram
+
+The diagram below summarizes the platform's data, modeling, application, and deployment layers.
+
+- [View the full architecture diagram](docs/ARCHITECTURE_DIAGRAM.md)
