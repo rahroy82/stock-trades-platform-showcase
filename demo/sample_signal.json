@@ -1,0 +1,12 @@
+{
+  "status": "available",
+  "symbol": "DEMO",
+  "prediction": "UP",
+  "probability_up": 0.64,
+  "probability_down": 0.36,
+  "signal": "HOLD_NEUTRAL",
+  "confidence": "moderate",
+  "eligible": false,
+  "reason": "One or more research safeguards did not pass.",
+  "data_type": "synthetic_showcase_example"
+}

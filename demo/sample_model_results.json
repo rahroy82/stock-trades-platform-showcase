@@ -1,0 +1,15 @@
+{
+  "status": "available",
+  "symbol": "DEMO",
+  "model_family": "gradient_boosting",
+  "target": "next_period_direction",
+  "test_roc_auc": 0.61,
+  "test_accuracy": 0.57,
+  "history_summary": {
+    "rows": 1250,
+    "months": 58
+  },
+  "warnings": [
+    "Synthetic public showcase data"
+  ]
+}
