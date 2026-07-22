@@ -3,37 +3,36 @@
 ```mermaid
 flowchart TD
     A[Market Data Providers] --> B[Ingestion and Normalization]
-    B --> C[Cloud Data Lake]
+    B --> C[Raw Market Data]
+    C --> D[Curated Bars]
+    D --> E[Feature Engineering and Validation]
+    E --> F[ML Features]
+    F --> G[Model Training and Evaluation]
 
-    C --> C1[Raw Market Data]
-    C --> C2[Curated Bars]
-    C --> C3[ML Features]
-    C --> C4[Artifacts and Experiment Metadata]
+    G --> G1[Chronological Holdout Testing]
+    G --> G2[Walk-Forward Validation]
+    G --> G3[Experiment Comparison and Ranking]
+    G --> G4[Signal Generation and Safeguards]
 
-    C2 --> D[Feature Engineering and Validation]
-    C3 --> E[Model Training and Evaluation]
+    G4 --> H[FastAPI Service Layer]
+    H --> I[Streamlit Dashboard]
 
-    D --> E
-    E --> E1[Chronological Holdout Testing]
-    E --> E2[Walk-Forward Validation]
-    E --> E3[Experiment Comparison and Ranking]
-    E --> E4[Signal Generation and Safeguards]
+    I --> J1[Guided Mode]
+    I --> J2[Trader Mode]
+    I --> J3[Quant Mode]
 
-    E4 --> F[FastAPI Service Layer]
+    J1 --> K1[Retail-Friendly Signal Experience]
+    J2 --> K2[Pipeline Activity and Model Insight]
+    J3 --> K3[Pipeline Operations Center]
+    J3 --> K4[Feature Selection and Research Controls]
 
-    F --> G1[Guided Mode]
-    F --> G2[Trader Mode]
-    F --> G3[Quant Mode]
+    L[Artifacts and Experiment Metadata]
+    G --> L
+    L --> H
 
-    G3 --> H[Pipeline Operations Center]
-    G3 --> I[Feature Selection and Research Controls]
-    G2 --> J[Pipeline Activity and Model Insight]
-    G1 --> K[Retail-Friendly Signal Experience]
-
-    L[Private Source Repository] --> M[CI/CD Build Pipeline]
-    M --> N[Private Container Registry]
-    N --> O[AWS Demo Deployment]
-    O --> P[Restricted Public Demo]
-
-    F --> O
+    M[Private Source Repository] --> N[CI/CD Build Pipeline]
+    N --> O[Private Amazon ECR]
+    O --> P[Amazon ECS Demo Environment]
+    H --> P
+    P --> Q[Restricted Public Demo]
 ```
