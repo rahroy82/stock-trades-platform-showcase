@@ -165,3 +165,41 @@ See [NOTICE.md](NOTICE.md) for the full notice.
 ## Disclaimer
 
 This project is a research and software-engineering demonstration. It does not provide financial, investment, legal, tax, or trading advice. Model outputs can be inaccurate, stale, or unsuitable for real-world decisions. No live-trading capability is offered through this public showcase.
+
+## Platform Screenshots and Product Tours
+
+### Guided Mode
+
+[![Guided Mode](assets/screenshots/guided-mode.png)](assets/product-tour/Guided_Mode-Overview.pdf)
+
+Simplified signals and automatic platform decisions for newer retail traders.
+
+- [View Guided Mode Overview PDF](assets/product-tour/Guided_Mode-Overview.pdf)
+- [View Guided Mode Latest Signal PDF](assets/product-tour/Guided_Mode-Latest_Signal.pdf)
+
+### Trader Mode
+
+[![Trader Mode](assets/screenshots/trader-mode.png)](assets/product-tour/Trader_Mode-Overview.pdf)
+
+More strategy and model insight without exposing every research control.
+
+- [View Trader Mode Overview PDF](assets/product-tour/Trader_Mode-Overview.pdf)
+- [View Trader Mode Latest Signal PDF](assets/product-tour/Trader_Mode-Latest_Signal.pdf)
+- [View Trader Mode Pipeline Activity PDF](assets/product-tour/Trader_Mode-Pipeline_Activity.pdf)
+
+### Quant Mode
+
+[![Quant Mode](assets/screenshots/quant-mode.png)](assets/product-tour/Quant_Mode-Feature_Selection.pdf)
+
+Advanced feature selection, experiment comparison, pipeline monitoring, and model diagnostics.
+
+- [View Quant Mode Feature Selection PDF](assets/product-tour/Quant_Mode-Feature_Selection.pdf)
+- [View Quant Mode Model Results PDF](assets/product-tour/Quant_Mode-Model-Results.pdf)
+- [View Quant Mode Pipeline Operations Center PDF](assets/product-tour/Quant_Mode-Pipeline-Operations-Center.pdf)
+- [View Quant Mode Experiment Leaderboard PDF](assets/product-tour/Quant_Mode-Experiment_Leaderboard.pdf)
+
+### Additional Views
+
+| Latest Signal | Model Comparison | Pipeline Operations Center |
+|---|---|---|
+| ![Latest Signal](assets/screenshots/latest-signal.png) | ![Model Comparison](assets/screenshots/model-comparison.png) | ![Pipeline Operations Center](assets/screenshots/pipeline_operations-center.png) |
